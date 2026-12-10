@@ -57,3 +57,10 @@ Hi! I'm Vinícius. I enjoy building digital products that make people's lives ea
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 </details>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uasouz/uasouz/output/snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/uasouz/uasouz/output/snake.svg">
+</picture>
+</div>
